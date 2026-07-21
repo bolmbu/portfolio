@@ -1,0 +1,20 @@
+import type { Metadata } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "Atiwit Sombatyanuchit | Portfolio",
+  description:
+    "Web portfolio สำหรับสมัครสหกิจศึกษา แสดงผลงาน ทักษะ กิจกรรม และช่องทางการติดต่อ"
+};
+
+export default function RootLayout({
+  children
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="th">
+      <body>{children}</body>
+    </html>
+  );
+}
