@@ -291,9 +291,9 @@ export default function Home() {
                 <span>อีเมล</span>
                 <strong>{profile.email}</strong>
               </a>
-              <a href={profile.github} target="_blank" rel="noreferrer">
-                <span>Tel:</span>
-                <strong>098 - 6705173</strong>
+              <a href="tel:+66986705173">
+                <span>โทรศัพท์</span>
+                <strong>098-670-5173</strong>
               </a>
 
               <div>
