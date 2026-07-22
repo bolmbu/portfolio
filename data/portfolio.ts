@@ -1,14 +1,12 @@
 export const profile = {
   name: "Atiwit Sombatyanuchit",
-  thaiName: "อธิวัฒน์ สมบัติยานุชิต",
+  thaiName: "อติวิชญ์ สมบัติยานุชิต",
   role: "Information Technology Student",
   headline: "AI, Computer Vision & Full-stack Development",
   summary:
-    "นักศึกษาเทคโนโลยีสารสนเทศที่สนใจการพัฒนาเว็บแอปพลิเคชัน ปัญญาประดิษฐ์ Computer Vision และระบบสามมิติ โดยมุ่งเน้นการสร้างระบบที่ใช้งานง่ายและสามารถแก้ปัญหาในชีวิตจริงได้",
+    "ผมเป็นนักศึกษาเทคโนโลยีสารสนเทศที่สนใจการเรียนรู้และพัฒนาทักษะด้านเทคโนโลยี โดยมีพื้นฐานการเขียนโปรแกรมด้วยภาษา Python และชอบเรียนรู้ผ่านการลงมือทำโปรเจกต์จริง ปัจจุบันกำลังมองหาโอกาสสหกิจศึกษาเพื่อเรียนรู้กระบวนการทำงานร่วมกับทีม และพัฒนาตัวเองจากประสบการณ์การทำงานจริง",
   location: "Thailand",
-  email: "your.email@example.com",
-  github: "https://github.com/your-username",
-  linkedin: "https://www.linkedin.com/in/your-username",
+  email: "atiwit.somb@bumail.net",
   university: "[ชื่อมหาวิทยาลัย]",
   faculty: "[ชื่อคณะ / สาขาวิชาเทคโนโลยีสารสนเทศ]",
   studyPeriod: "[ปีที่เริ่มศึกษา] – ปัจจุบัน",
@@ -16,6 +14,7 @@ export const profile = {
   coopRoles: [
     "Full-stack Developer",
     "Frontend Developer",
+    "Backend Developer",
     "AI Developer",
     "Computer Vision Developer"
   ]
@@ -87,15 +86,20 @@ export const otherProjects = [
 export const technicalSkills = [
   {
     group: "Programming",
-    items: ["Python", "JavaScript", "TypeScript", "HTML", "CSS", "SQL"]
+    items: ["Python", "SQL"]
   },
   {
     group: "Frameworks & Libraries",
     items: ["Next.js", "React", "FastAPI", "Three.js", "Ultralytics YOLO", "OpenCV"]
   },
+  
   {
     group: "Tools & Technologies",
-    items: ["Git", "GitHub", "Visual Studio Code", "Figma", "Blender", "Postman"]
+    items: ["Git", "GitHub", "Visual Studio Code", "Figma", "Blender", "Power BI"]
+  },
+  {
+    group: "Design & Media Tools",
+    items: ["Figma", "Adobe Photoshop", "Adobe Premiere Pro"]
   },
   {
     group: "Knowledge",

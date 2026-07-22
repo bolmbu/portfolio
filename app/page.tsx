@@ -30,7 +30,7 @@ export default function Home() {
                 กำลังมองหาโอกาสสหกิจศึกษา
               </div>
 
-              <p className="hero-greeting">สวัสดีครับ ผม</p>
+              <p className="hero-greeting">Welcome to My Portfolio</p>
               <h1>
                 {profile.name}
                 <span>{profile.thaiName}</span>
@@ -129,7 +129,7 @@ export default function Home() {
 
               <div className="coop-card card">
                 <span className="card-number">03</span>
-                <h3>ตำแหน่งสหกิจที่สนใจ</h3>
+                <h3>ตำแหน่งที่สนใจ</h3>
                 <div className="role-list">
                   {profile.coopRoles.map((role) => (
                     <span key={role}>{role}</span>
@@ -209,7 +209,7 @@ export default function Home() {
           <div className="container">
             <SectionHeading
               eyebrow="TECHNICAL SKILLS"
-              title="ทักษะและเทคโนโลยี"
+              title="Hard skills"
               description="เทคโนโลยีที่เคยนำมาใช้ในการเรียนและการพัฒนาโปรเจกต์"
             />
 
@@ -241,31 +241,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="section section-tinted" id="activities">
-          <div className="container">
-            <SectionHeading
-              eyebrow="ACTIVITIES"
-              title="กิจกรรมและการมีส่วนร่วม"
-              description="แสดงชื่อกิจกรรม วันที่ บทบาท และสิ่งที่ได้รับจากการเข้าร่วม"
-            />
 
-            <div className="activity-list">
-              {activities.map((activity, index) => (
-                <article className="activity-card card" key={`${activity.title}-${index}`}>
-                  <Placeholder label={`ภาพกิจกรรม ${index + 1}`} ratio="landscape" />
-                  <div className="activity-content">
-                    <div className="activity-meta">
-                      <span>{activity.date}</span>
-                      <span>{activity.role}</span>
-                    </div>
-                    <h3>{activity.title}</h3>
-                    <p>{activity.description}</p>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
 
         <section className="section" id="certificates">
           <div className="container">
@@ -316,13 +292,10 @@ export default function Home() {
                 <strong>{profile.email}</strong>
               </a>
               <a href={profile.github} target="_blank" rel="noreferrer">
-                <span>GitHub</span>
-                <strong>github.com/your-username</strong>
+                <span>Tel:</span>
+                <strong>098 - 6705173</strong>
               </a>
-              <a href={profile.linkedin} target="_blank" rel="noreferrer">
-                <span>LinkedIn</span>
-                <strong>linkedin.com/in/your-username</strong>
-              </a>
+
               <div>
                 <span>สถานที่</span>
                 <strong>{profile.location}</strong>
