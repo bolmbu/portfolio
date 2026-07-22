@@ -4,7 +4,6 @@ import Navbar from "@/components/Navbar";
 import Placeholder from "@/components/Placeholder";
 import SectionHeading from "@/components/SectionHeading";
 import {
-  activities,
   certificates,
   featuredProject,
   otherProjects,
@@ -12,6 +11,27 @@ import {
   softSkills,
   technicalSkills
 } from "@/data/portfolio";
+
+const projectImages = {
+  virtualFence: {
+    src: "/images/projects/virtual-fence-page.png",
+    alt: "ตัวอย่างระบบตรวจจับบุคคลที่เข้าสู่เขตหวงห้าม"
+  },
+  thaiHandwriting: {
+    src: "/images/projects/thai-handwriting-page.png",
+    alt: "หน้าจอโปรเจกต์จัดเก็บชุดข้อมูลลายมือภาษาไทย"
+  }
+};
+
+function getProjectImage(title: string) {
+  const normalizedTitle = title.toLowerCase();
+
+  if (normalizedTitle.includes("virtual")) {
+    return projectImages.virtualFence;
+  }
+
+  return projectImages.thaiHandwriting;
+}
 
 export default function Home() {
   return (
@@ -69,7 +89,14 @@ export default function Home() {
 
             <div className="hero-visual">
               <div className="profile-frame">
-                <Placeholder label="รูปโปรไฟล์ชุดสุภาพ" ratio="portrait" />
+                <Image
+                  src="/images/profile/atiwit-profile.png"
+                  alt="รูปโปรไฟล์ของ Atiwit Sombatyanuchit"
+                  width={800}
+                  height={1000}
+                  className="profile-image"
+                  priority
+                />
               </div>
               <div className="floating-card floating-card-top">
                 <span className="floating-icon">AI</span>
@@ -102,15 +129,11 @@ export default function Home() {
                 <span className="card-number">01</span>
                 <h3>ประวัติโดยย่อ</h3>
                 <p>
-                  ปัจจุบันกำลังศึกษาในสาขาเทคโนโลยีสารสนเทศ มีความสนใจด้านการพัฒนา
-                  Web Application, Artificial Intelligence, Computer Vision
-                  และระบบสามมิติ โดยชอบเรียนรู้ผ่านการลงมือพัฒนาโปรเจกต์จริง
-                  และปรับปรุงระบบจากปัญหาที่พบระหว่างการใช้งาน
+ปัจจุบันกำลังศึกษาอยู่ที่คณะเทคโนโลยีสารสนเทศและนวัตกรรม สาขาวิชาวิทยาการคอมพิวเตอร์ มีความสนใจด้าน Artificial Intelligence, Computer Vision การพัฒนาเว็บแอปพลิเคชัน และระบบสามมิติ โดยชอบเรียนรู้จากการลงมือทำโปรเจกต์จริง รวมถึงนำปัญหาที่พบระหว่างการพัฒนามาปรับปรุงงานให้ดีขึ้น
+
+ผมต้องการพัฒนาทักษะด้านการเขียนโปรแกรมและการพัฒนาระบบ เพื่อสร้างผลงานที่ใช้งานง่ายและช่วยแก้ปัญหาได้จริง พร้อมเรียนรู้จากประสบการณ์การทำงานร่วมกับผู้อื่น
                 </p>
-                <p>
-                  เป้าหมายของผมคือการนำความรู้ด้านการเขียนโปรแกรมและการออกแบบระบบ
-                  มาพัฒนาผลิตภัณฑ์ที่ใช้งานง่าย มีประโยชน์ และสามารถแก้ปัญหาให้ผู้ใช้งานได้จริง
-                </p>
+
               </div>
 
               <div className="education-card card">
@@ -137,7 +160,7 @@ export default function Home() {
                 </div>
                 <p>
                   พร้อมเรียนรู้เทคโนโลยีใหม่ ทำงานร่วมกับทีม
-                  และนำข้อเสนอแนะไปปรับปรุงงานอย่างต่อเนื่อง
+                  และนำข้อเสนอแนะไปปรับปรุง
                 </p>
               </div>
             </div>
@@ -154,7 +177,15 @@ export default function Home() {
 
             <article className="featured-project">
               <div className="featured-project-image">
-                <Placeholder label="ภาพหน้าหลักโปรเจกต์ Sketch2Spec" ratio="wide" />
+                <Image
+                  src="/images/projects/scg-homepage.png"
+                  alt="หน้าแรกของโปรเจกต์ Sketch2Spec"
+                  width={1257}
+                  height={943}
+                  sizes="(max-width: 980px) 100vw, 58vw"
+                  className="featured-project-cover"
+                  priority
+                />
                 <span className="featured-badge">Featured Project</span>
               </div>
 
@@ -179,14 +210,21 @@ export default function Home() {
             </article>
 
             <div className="project-grid">
-              {otherProjects.map((project, index) => (
-                <article className="project-card card" key={project.title}>
-                  <Placeholder
-                    label={`ภาพผลงาน ${index + 2}`}
-                    ratio="landscape"
-                    className="project-placeholder"
-                  />
-                  <div className="project-card-body">
+              {otherProjects.map((project) => {
+                const projectImage = getProjectImage(project.title);
+
+                return (
+                  <article className="project-card card" key={project.title}>
+                    <div className="project-card-image">
+                      <Image
+                        src={projectImage.src}
+                        alt={projectImage.alt}
+                        width={1257}
+                        height={943}
+                        sizes="(max-width: 760px) 100vw, 50vw"
+                      />
+                    </div>
+                    <div className="project-card-body">
                     <span className="project-category">{project.category}</span>
                     <h3>{project.title}</h3>
                     <p>{project.description}</p>
@@ -198,9 +236,10 @@ export default function Home() {
                     <a className="text-link muted-link" href={project.link}>
                       เพิ่มรายละเอียดภายหลัง <span aria-hidden="true">→</span>
                     </a>
-                  </div>
-                </article>
-              ))}
+                    </div>
+                  </article>
+                );
+              })}
             </div>
           </div>
         </section>

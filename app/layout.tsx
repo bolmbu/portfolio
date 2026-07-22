@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Atiwit Sombatyanuchit | Portfolio",
   description:
-    "Web portfolio สำหรับสมัครสหกิจศึกษา แสดงผลงาน ทักษะ กิจกรรม และช่องทางการติดต่อ"
+    "Web portfolio สำหรับสมัครสหกิจศึกษา แสดงผลงาน โปรเจกต์ ทักษะ ใบรับรอง และช่องทางการติดต่อ"
 };
 
 export default function RootLayout({

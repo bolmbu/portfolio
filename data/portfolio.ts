@@ -1,22 +1,20 @@
 export const profile = {
   name: "Atiwit Sombatyanuchit",
   thaiName: "อติวิชญ์ สมบัติยานุชิต",
-  role: "Information Technology Student",
-  headline: "AI, Computer Vision & Full-stack Development",
+  role: "Computer Science Student",
+  headline: "Computer Science Student",
   summary:
-    "ผมเป็นนักศึกษาเทคโนโลยีสารสนเทศที่สนใจการเรียนรู้และพัฒนาทักษะด้านเทคโนโลยี โดยมีพื้นฐานการเขียนโปรแกรมด้วยภาษา Python และชอบเรียนรู้ผ่านการลงมือทำโปรเจกต์จริง ปัจจุบันกำลังมองหาโอกาสสหกิจศึกษาเพื่อเรียนรู้กระบวนการทำงานร่วมกับทีม และพัฒนาตัวเองจากประสบการณ์การทำงานจริง",
+    "นักศึกษาคณะเทคโนโลยีสารสนเทศและนวัตกรรม สาขาวิทยาการคอมพิวเตอร์ มีพื้นฐานการเขียนโปรแกรมด้วยภาษา Python สนใจงานด้าน AI, Computer Vision และการจัดเตรียมข้อมูล โดยเรียนรู้ผ่านการลงมือพัฒนาโปรเจกต์จริง",
   location: "Thailand",
   email: "atiwit.somb@bumail.net",
-  university: "[ชื่อมหาวิทยาลัย]",
-  faculty: "[ชื่อคณะ / สาขาวิชาเทคโนโลยีสารสนเทศ]",
-  studyPeriod: "[ปีที่เริ่มศึกษา] – ปัจจุบัน",
-  gpa: "[ใส่ GPA หากต้องการเปิดเผย]",
+  university: "มหาวิทยาลัยกรุงเทพ",
+  faculty: "คณะเทคโนโลยีสารสนเทศและนวัตกรรม สาขาวิทยาการคอมพิวเตอร์",
+  studyPeriod: "กำลังศึกษาอยู่",
+  gpa: "",
   coopRoles: [
-    "Full-stack Developer",
-    "Frontend Developer",
-    "Backend Developer",
-    "AI Developer",
-    "Computer Vision Developer"
+    "Python Developer Intern",
+    "AI / Computer Vision Intern",
+    "Software Developer Intern"
   ]
 };
 
@@ -25,21 +23,20 @@ export const featuredProject = {
   title: "Sketch2Spec",
   subtitle: "AI-powered Floor Plan to 3D Platform",
   overview:
-    "เว็บแอปพลิเคชันสำหรับแปลงภาพแปลนบ้านแบบ 2 มิติให้เป็นโมเดลสามมิติ โดยใช้ AI ตรวจจับกำแพง ประตู และหน้าต่าง พร้อมเครื่องมือแก้ไขแปลน เลือกวัสดุ และประมาณค่าใช้จ่าย",
+    "เว็บแอปพลิเคชันสำหรับแปลงภาพแปลนบ้านแบบ 2 มิติให้เป็นโมเดลสามมิติ โดยใช้ AI ตรวจจับส่วนประกอบในภาพแปลน พร้อมเครื่องมือแก้ไข เลือกวัสดุ และประมาณค่าใช้จ่าย",
   problem:
     "ผู้ใช้งานทั่วไปอาจเข้าใจแปลนบ้านแบบ 2 มิติได้ยาก และโปรแกรมออกแบบบ้านส่วนใหญ่มีความซับซ้อน จึงพัฒนาระบบที่ช่วยเปลี่ยนแปลนให้เป็นภาพสามมิติและแก้ไขได้ง่ายขึ้น",
   responsibilities: [
     "เตรียมและจัดการชุดข้อมูลภาพแปลน",
-    "ฝึกสอนและประเมินโมเดล YOLO สำหรับตรวจจับโครงสร้าง",
+    "ฝึกและทดสอบโมเดล YOLO สำหรับตรวจจับภาพแปลน",
     "พัฒนา Backend API ด้วย FastAPI",
-    "พัฒนา Frontend ด้วย Next.js และ React",
+    "เชื่อมต่อผลลัพธ์ของโมเดลกับหน้าเว็บ",
     "สร้างระบบแสดงผลและแก้ไขโมเดล 3D ด้วย Three.js",
-    "ออกแบบ UX/UI ให้เหมาะกับผู้ใช้งานทั่วไป",
     "ทดสอบระบบ แก้ไขบัค และปรับปรุงประสบการณ์ใช้งาน"
   ],
   features: [
     "อัปโหลดภาพแปลนและประมวลผลด้วย AI",
-    "ตรวจจับกำแพง ประตู และหน้าต่าง",
+    "ตรวจจับส่วนประกอบภายในภาพแปลน",
     "ตรวจสอบและแก้ไขผลลัพธ์ในมุมมอง 2D",
     "สร้างโมเดลบ้านสามมิติอัตโนมัติ",
     "เพิ่ม ลบ และปรับแก้กำแพง",
@@ -48,93 +45,67 @@ export const featuredProject = {
     "คำนวณปริมาณวัสดุและงบประมาณ"
   ],
   technologies: [
-    "Next.js",
-    "React",
-    "TypeScript",
-    "FastAPI",
     "Python",
-    "YOLO",
+    "Ultralytics YOLO",
+    "FastAPI",
+    "Next.js",
+    "TypeScript",
     "Three.js",
-    "Blender",
     "Git"
   ],
   status:
     "อยู่ระหว่างการพัฒนาและปรับปรุงความแม่นยำของ AI รวมถึงประสบการณ์การใช้งานของเครื่องมือแก้ไข 2D และ 3D",
-  github: "#",
-  demo: "#"
+  image: "/images/projects/scg-homepage.png",
+  video: "/images/projects/scg-demo.mp4",
+  link: "/projects/sketch2spec"
 };
 
 export const otherProjects = [
   {
-    title: "Web Application Project",
-    category: "Full-stack Development",
+    slug: "virtual-fence",
+    title: "VirtualFence Project",
+    category: "AI / Computer Vision",
     description:
-      "ใส่รายละเอียดผลงานจากรายวิชาหรือโปรเจกต์เว็บที่ต้องการนำเสนอ พร้อมอธิบายปัญหา หน้าที่ของตนเอง และผลลัพธ์ที่ได้",
-    technologies: ["React", "Node.js", "Database"],
-    link: "#"
+      "ระบบตรวจจับบุคคลที่เข้าไปในเขตหวงห้ามจากภาพ วิดีโอ หรือกล้องแบบเรียลไทม์ โดยตรวจสอบตำแหน่งของบุคคลเทียบกับพื้นที่เฝ้าระวังที่กำหนดไว้",
+    technologies: ["Python", "Ultralytics YOLO", "OpenCV"],
+    image: "/images/projects/virtual-fence-page.png",
+    video: "/images/projects/virtual-fence-demo.mp4",
+    link: "/projects/virtual-fence"
   },
   {
-    title: "UX/UI Design Project",
-    category: "User Experience Design",
+    slug: "thai-handwriting",
+    title: "Thai Handwriting Dataset",
+    category: "Dataset Preparation / AI",
     description:
-      "ใส่รายละเอียดงานออกแบบ UX/UI พร้อมภาพหน้าจอจาก Figma และอธิบายกระบวนการคิด การออกแบบ และสิ่งที่ได้รับผิดชอบ",
-    technologies: ["Figma", "Wireframe", "Prototype"],
-    link: "#"
+      "โปรเจกต์รวบรวมและจัดเตรียมชุดข้อมูลลายมือภาษาไทย เพื่อนำไปใช้ฝึกโมเดล AI สำหรับตรวจจับหรือรู้จำลายมือในขั้นตอนต่อไป",
+    technologies: ["Python", "Dataset Preparation", "Image Processing"],
+    image: "/images/projects/thai-handwriting-page.png",
+    video: "/images/projects/thai-handwriting-demo.mp4",
+    link: "/projects/thai-handwriting"
   }
 ];
 
 export const technicalSkills = [
   {
     group: "Programming",
-    items: ["Python", "SQL"]
+    items: ["Python"]
   },
   {
-    group: "Frameworks & Libraries",
-    items: ["Next.js", "React", "FastAPI", "Three.js", "Ultralytics YOLO", "OpenCV"]
+    group: "AI & Project Experience",
+    items: [
+      "Ultralytics YOLO",
+      "Computer Vision",
+      "Dataset Preparation",
+      "Model Training"
+    ]
   },
-  
   {
-    group: "Tools & Technologies",
-    items: ["Git", "GitHub", "Visual Studio Code", "Figma", "Blender", "Power BI"]
+    group: "Development & Data Tools",
+    items: ["Visual Studio Code", "Git", "GitHub", "Power BI"]
   },
   {
     group: "Design & Media Tools",
     items: ["Figma", "Adobe Photoshop", "Adobe Premiere Pro"]
-  },
-  {
-    group: "Knowledge",
-    items: [
-      "Computer Vision",
-      "Model Training",
-      "Dataset Preparation",
-      "REST API",
-      "Responsive Web Design",
-      "UX/UI Design"
-    ]
-  }
-];
-
-export const activities = [
-  {
-    title: "[ชื่อกิจกรรมหรือการแข่งขัน]",
-    date: "[วัน / เดือน / ปี]",
-    role: "[บทบาทของคุณ]",
-    description:
-      "อธิบายว่ากิจกรรมนี้เกี่ยวกับอะไร คุณมีส่วนร่วมอย่างไร และได้รับประสบการณ์หรือความรู้เรื่องใด"
-  },
-  {
-    title: "[ชื่อสัมมนาหรือกิจกรรมด้านเทคโนโลยี]",
-    date: "[วัน / เดือน / ปี]",
-    role: "ผู้เข้าร่วมกิจกรรม",
-    description:
-      "อธิบายหัวข้อสำคัญของงาน สิ่งที่ได้เรียนรู้ และความเกี่ยวข้องกับสายงานที่สนใจ"
-  },
-  {
-    title: "[ชื่อกิจกรรมหรือชมรม]",
-    date: "[ช่วงเวลาที่เข้าร่วม]",
-    role: "[ตำแหน่งหรือหน้าที่]",
-    description:
-      "อธิบายหน้าที่ ความรับผิดชอบ การทำงานร่วมกับผู้อื่น และผลลัพธ์จากการเข้าร่วมกิจกรรม"
   }
 ];
 

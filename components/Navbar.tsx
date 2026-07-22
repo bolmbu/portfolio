@@ -6,9 +6,7 @@ const links = [
   ["เกี่ยวกับฉัน", "#about"],
   ["ผลงาน", "#projects"],
   ["ทักษะ", "#skills"],
-  ["กิจกรรม", "#activities"],
   ["ใบรับรอง", "#certificates"],
-  ["ติดต่อ", "#contact"]
 ];
 
 export default function Navbar() {
@@ -19,7 +17,7 @@ export default function Navbar() {
   return (
     <header className="site-header">
       <div className="container nav-inner">
-        <a className="brand" href="#home" onClick={closeMenu} aria-label="กลับหน้าหลัก">
+        <a className="brand" href="#home" onClick={closeMenu} aria-label="กลับด้านบน">
           <span className="brand-mark">AS</span>
           <span>Atiwit</span>
         </a>

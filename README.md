@@ -1,117 +1,93 @@
 # Atiwit Cooperative Education Portfolio
 
-Web Portfolio สำหรับสมัครสหกิจศึกษา สร้างด้วย Next.js และออกแบบให้รองรับทั้ง Computer และ Smart Phone
+Web Portfolio สำหรับสมัครสหกิจศึกษา พัฒนาด้วย Next.js และรองรับทั้งคอมพิวเตอร์และโทรศัพท์มือถือ
 
-## สิ่งที่มีในโปรเจกต์
+## เนื้อหาในเว็บไซต์
 
-- หน้า Home พร้อมรูปโปรไฟล์แบบ Placeholder
-- About Me และ Education
-- Featured Project: Sketch2Spec
-- หน้ารายละเอียดโครงการ Sketch2Spec
-- Projects เพิ่มเติม
-- Technical Skills และ Soft Skills
-- Activities
-- Certifications พร้อมภาพใบรับรอง Oracle จริง 3 ใบในหน้า Home
-- Contact และ Social Links
-- Responsive Navigation สำหรับมือถือ
-- Placeholder สำหรับรูปทั้งหมด
+- หน้าแนะนำตัวและข้อมูลการศึกษา
+- โปรเจกต์ Sketch2Spec พร้อมภาพและวิดีโอสาธิต
+- โปรเจกต์ VirtualFence พร้อมภาพและวิดีโอสาธิต
+- โปรเจกต์ Thai Handwriting Dataset พร้อมภาพและวิดีโอสาธิต
+- Hard Skills และ Soft Skills
+- ใบรับรอง Oracle จำนวน 3 ใบ
+- ช่องทางการติดต่อ
+- เมนู Responsive สำหรับโทรศัพท์มือถือ
 
-## แก้ไขข้อมูลส่วนตัว
+## โครงสร้างหน้าสำคัญ
 
-ข้อมูลทั้งหมดอยู่ในไฟล์:
+```text
+app/page.tsx
+app/projects/sketch2spec/page.tsx
+app/projects/virtual-fence/page.tsx
+app/projects/thai-handwriting/page.tsx
+data/portfolio.ts
+app/globals.css
+```
+
+รูปภาพและวิดีโอของโปรเจกต์อยู่ใน:
+
+```text
+public/images/projects/
+```
+
+## แก้ไขข้อมูล Portfolio
+
+ข้อมูลชื่อ ประวัติ ทักษะ โปรเจกต์ และใบรับรองอยู่ใน:
 
 ```text
 data/portfolio.ts
 ```
 
-แก้ไขรายการต่อไปนี้ก่อนเผยแพร่:
-
-- ชื่อมหาวิทยาลัยและคณะ
-- ช่วงปีการศึกษา
-- GPA
-- อีเมล
-- GitHub
-- LinkedIn
-- รายละเอียดผลงานอื่น
-- กิจกรรม
-- ใบรับรองเพิ่มเติม (ใบรับรอง Oracle 3 ใบถูกใส่ไว้แล้ว)
-- ลิงก์ GitHub และ Demo ของ Sketch2Spec
-
-## ใบรับรองที่ใส่ไว้แล้ว
-
-ใบรับรองทั้ง 3 ใบแสดงเป็นรูปภาพในส่วน Certifications ของหน้า Home โดยไม่มีปุ่มดาวน์โหลดไฟล์ PDF:
-
-- Oracle Cloud Success Navigator Essentials - 12 พฤษภาคม 2025
-- Oracle Fusion Cloud Applications SCM Certified Foundations Associate - 11 พฤษภาคม 2025
-- Oracle Fusion Cloud Applications HCM Certified Foundations Associate - 8 พฤษภาคม 2025
-
-ไฟล์รูปอยู่ใน:
-
-```text
-public/images/certificates/
-```
-
-## เปลี่ยน Placeholder เป็นรูปจริง
-
-ในหน้าเว็บจะมีส่วน Placeholder ระบุชื่อรูปที่ควรใส่ สามารถแทนที่ด้วย `next/image` ได้ ตัวอย่าง:
-
-```tsx
-import Image from "next/image";
-
-<Image
-  src="/images/profile.jpg"
-  alt="รูปโปรไฟล์ของ Atiwit Sombatyanuchit"
-  width={800}
-  height={1000}
-/>
-```
-
-ให้สร้างโฟลเดอร์:
-
-```text
-public/images/
-```
-
-แล้วนำรูปไปวางในโฟลเดอร์ดังกล่าว
+รูปโปรไฟล์บนหน้าแรกยังเป็น Placeholder สามารถเปลี่ยนเป็นรูปจริงได้ภายหลัง
 
 ## วิธีรัน
 
-ต้องมี Node.js 20 ขึ้นไป
+ต้องติดตั้ง Node.js 20 ขึ้นไป
 
-```bash
+```powershell
 npm install
 npm run dev
 ```
 
-เปิด:
+เปิดเว็บไซต์ที่:
 
 ```text
 http://localhost:3000
 ```
 
-## วิธี Build ตรวจสอบก่อนเผยแพร่
+หน้ารายละเอียดโปรเจกต์:
 
-```bash
-npm run build
-npm run start
+```text
+http://localhost:3000/projects/sketch2spec
+http://localhost:3000/projects/virtual-fence
+http://localhost:3000/projects/thai-handwriting
 ```
 
-## นำขึ้น Vercel
+## ตรวจสอบก่อนเผยแพร่
 
-1. สร้าง Repository บน GitHub
-2. Push โปรเจกต์นี้ขึ้น GitHub
-3. เข้า Vercel และเลือก Import Project
-4. เลือก Repository ของ Portfolio
-5. กด Deploy
-6. เปิดลิงก์ Production ด้วยโหมดไม่ระบุตัวตนเพื่อตรวจสอบว่าเข้าถึงแบบสาธารณะได้
+```powershell
+npm run build
+```
+
+เมื่อ Build สำเร็จจึง Push ขึ้น GitHub:
+
+```powershell
+git add .
+git commit -m "Update portfolio projects"
+git push
+```
+
+Vercel จะ Deploy จาก Branch `main` โดยอัตโนมัติเมื่อเชื่อม Repository ไว้แล้ว
+
+## หมายเหตุเกี่ยวกับวิดีโอ
+
+วิดีโอสาธิตถูกลดขนาดเป็น 1280×720 และ 30 FPS เพื่อให้ไฟล์มีขนาดเหมาะกับ GitHub และโหลดบนเว็บไซต์ได้เร็วขึ้น
 
 ## Checklist ก่อนส่งสมัครสหกิจ
 
-- แก้ Placeholder และข้อความวงเล็บเหลี่ยมทั้งหมด
-- ตรวจตัวสะกดภาษาไทยและภาษาอังกฤษ
-- ตรวจการแสดงผลบนมือถือและคอมพิวเตอร์
-- ทดสอบทุกลิงก์
-- ตรวจว่า GitHub Repository ไม่มี API Key หรือรหัสผ่าน
-- ไม่ใส่ที่อยู่บ้าน วันเกิด เลขบัตรประชาชน หรือข้อมูลสำคัญ
-- ไม่สร้างปุ่มดาวน์โหลด Resume หรือ Transcript
-- เปิดเว็บไซต์แบบสาธารณะ
+- ใส่รูปโปรไฟล์จริง
+- ตรวจชื่อ คณะ สาขา และข้อมูลการติดต่อ
+- ทดสอบภาพและวิดีโอของทั้ง 3 โปรเจกต์
+- ตรวจหน้าเว็บบนโทรศัพท์มือถือ
+- รัน `npm run build` ให้สำเร็จ
+- ตรวจว่า Repository ไม่มี API Key รหัสผ่าน หรือข้อมูลสำคัญ
