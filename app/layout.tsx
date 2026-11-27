@@ -10,12 +10,11 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Atiwit Sombatyanuchit | Portfolio",
-  description:
-    "Web portfolio สำหรับสมัครสหกิจศึกษา แสดงผลงาน โปรเจกต์ ทักษะ ใบรับรอง และช่องทางการติดต่อ"
+  description: "Web portfolio สำหรับสมัครสหกิจศึกษา แสดงผลงาน โปรเจกต์ ทักษะ ใบรับรอง และช่องทางการติดต่อ",
 };
 
 export default function RootLayout({
-  children
+  children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
