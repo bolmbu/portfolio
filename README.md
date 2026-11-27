@@ -1,93 +1,65 @@
-# Atiwit Cooperative Education Portfolio
+# Atiwit — Developer Portfolio
 
-Web Portfolio สำหรับสมัครสหกิจศึกษา พัฒนาด้วย Next.js และรองรับทั้งคอมพิวเตอร์และโทรศัพท์มือถือ
+พอร์ตโฟลิโอ Next.js สำหรับสมัครสหกิจศึกษา / ฝึกงานด้าน Front-End, Back-End และ Full-Stack
 
-## เนื้อหาในเว็บไซต์
+## รันผ่าน VS Code Terminal
 
-- หน้าแนะนำตัวและข้อมูลการศึกษา
-- โปรเจกต์ Sketch2Spec พร้อมภาพและวิดีโอสาธิต
-- โปรเจกต์ VirtualFence พร้อมภาพและวิดีโอสาธิต
-- โปรเจกต์ Thai Handwriting Dataset พร้อมภาพและวิดีโอสาธิต
-- Hard Skills และ Soft Skills
-- ใบรับรอง Oracle จำนวน 3 ใบ
-- ช่องทางการติดต่อ
-- เมนู Responsive สำหรับโทรศัพท์มือถือ
-
-## โครงสร้างหน้าสำคัญ
-
-```text
-app/page.tsx
-app/projects/sketch2spec/page.tsx
-app/projects/virtual-fence/page.tsx
-app/projects/thai-handwriting/page.tsx
-data/portfolio.ts
-app/globals.css
-```
-
-รูปภาพและวิดีโอของโปรเจกต์อยู่ใน:
-
-```text
-public/images/projects/
-```
-
-## แก้ไขข้อมูล Portfolio
-
-ข้อมูลชื่อ ประวัติ ทักษะ โปรเจกต์ และใบรับรองอยู่ใน:
-
-```text
-data/portfolio.ts
-```
-
-รูปโปรไฟล์บนหน้าแรกยังเป็น Placeholder สามารถเปลี่ยนเป็นรูปจริงได้ภายหลัง
-
-## วิธีรัน
-
-ต้องติดตั้ง Node.js 20 ขึ้นไป
+ใช้ Node.js 20.9 ขึ้นไป (แนะนำ Node.js 22 LTS)
 
 ```powershell
-npm install
+npm ci
 npm run dev
 ```
 
-เปิดเว็บไซต์ที่:
+เปิด http://localhost:3000
 
-```text
-http://localhost:3000
-```
-
-หน้ารายละเอียดโปรเจกต์:
-
-```text
-http://localhost:3000/projects/sketch2spec
-http://localhost:3000/projects/virtual-fence
-http://localhost:3000/projects/thai-handwriting
-```
-
-## ตรวจสอบก่อนเผยแพร่
+ตรวจ Production Build:
 
 ```powershell
 npm run build
+npm start
 ```
 
-เมื่อ Build สำเร็จจึง Push ขึ้น GitHub:
+## สิ่งที่ปรับใหม่
 
-```powershell
-git add .
-git commit -m "Update portfolio projects"
-git push
-```
+- ฟอนต์ไทย IBM Plex Sans Thai และอังกฤษ DM Sans ติดตั้งผ่าน Fontsource และเสิร์ฟจากเว็บเอง
+- เลย์เอาต์เน้นภาพผลงาน ลดกล่องซ้ำ เลขตกแต่ง และพื้นที่ว่างที่ไม่จำเป็น
+- ใช้ Radix Dialog สำหรับวิดีโอ ใบรับรอง และเมนูมือถือ รองรับปุ่ม Escape และจัดการ keyboard focus
+- ใช้ Radix Accordion สำหรับอ่านวิธีพัฒนา Sketch2Spec ทีละหัวข้อ
+- ใช้ Lucide สำหรับไอคอน UI (ไอคอนทั่วไป ไม่ใช่โลโก้แบรนด์)
+- เมนูแสดงส่วนที่กำลังอ่าน รองรับจอเล็กและ reduced motion
+- GPA 3.42 พร้อมเรซูเม่ภาษาไทย/อังกฤษใน public/Atiwit_Resume.pdf
+- เปลี่ยน GitHub เป็น https://github.com/bolmbu ทั้งเว็บและเรซูเม่
+- ใช้ภาพโปรไฟล์ที่ดึงจากเรซูเม่ที่ผู้ใช้ส่งมา
 
-Vercel จะ Deploy จาก Branch `main` โดยอัตโนมัติเมื่อเชื่อม Repository ไว้แล้ว
+## แก้เนื้อหา
 
-## หมายเหตุเกี่ยวกับวิดีโอ
+- ข้อมูลส่วนตัว โปรเจกต์ ทักษะ และใบรับรอง: data/portfolio.ts
+- หน้าแรกและการจัดวาง: app/page.tsx
+- รูปแบบทั้งเว็บ: app/globals.css
+- หน้ารายละเอียดโปรเจกต์: app/projects/*/page.tsx
+- หน้าต่างวิดีโอ / ใบรับรอง: components/ProjectMedia.tsx
+- ส่วนเปิดอ่านรายละเอียด: components/TechnicalAccordion.tsx
+- เมนู: components/Navbar.tsx
+- รูปและวิดีโอ: public/images/
+- PDF ที่ดาวน์โหลดได้: public/Atiwit_Resume.pdf
 
-วิดีโอสาธิตถูกลดขนาดเป็น 1280×720 และ 30 FPS เพื่อให้ไฟล์มีขนาดเหมาะกับ GitHub และโหลดบนเว็บไซต์ได้เร็วขึ้น
+เนื้อหาโครงการอ้างอิงไฟล์เดิม เรซูเม่ และประวัติแชทที่ค้นพบ ไม่ใส่ค่า mAP, FPS หรือจำนวนข้อมูลที่ยังยืนยันไม่ได้ ข้อจำกัดของ Sketch2Spec เป็นข้อมูลจากการพัฒนาเวอร์ชันที่เคยคุยกัน ควรแก้ตามโปรเจกต์ปัจจุบันเมื่อมีผลใหม่
 
-## Checklist ก่อนส่งสมัครสหกิจ
+scripts/dev.mjs เป็นตัวส่งต่อคำสั่งไป Next.js เพื่อรองรับทั้ง npm run dev ตามปกติ และ preview server ที่ส่ง --host/--port/--strictPort ไม่มีบริการภายนอกหรือ secret ที่ต้องตั้งค่า
 
-- ใส่รูปโปรไฟล์จริง
-- ตรวจชื่อ คณะ สาขา และข้อมูลการติดต่อ
-- ทดสอบภาพและวิดีโอของทั้ง 3 โปรเจกต์
-- ตรวจหน้าเว็บบนโทรศัพท์มือถือ
-- รัน `npm run build` ให้สำเร็จ
-- ตรวจว่า Repository ไม่มี API Key รหัสผ่าน หรือข้อมูลสำคัญ
+## แหล่ง components และ fonts
+
+- Radix Dialog: https://www.radix-ui.com/primitives/docs/components/dialog
+- Radix Accordion: https://www.radix-ui.com/primitives/docs/components/accordion
+- Lucide React: https://lucide.dev/guide/react/
+- IBM Plex Sans Thai: https://fontsource.org/fonts/ibm-plex-sans-thai
+- DM Sans: https://fontsource.org/fonts/dm-sans
+
+ติดตั้งเป็น dependencies ผ่าน npm ไม่ต้องคัดลอกโค้ดจากเว็บอื่น ไม่ต้องใช้บัญชีหรือ API key ของบริการเหล่านี้ ใบอนุญาตของแต่ละแพ็กเกจอยู่ในแพ็กเกจที่ติดตั้ง
+
+## อัปเดตเว็บเดิมบน Vercel
+
+แทนไฟล์ในโปรเจกต์เดิมด้วยไฟล์ใน ZIP นี้ โดยเก็บการตั้งค่า Git และ Vercel ของคุณไว้ รัน npm ci และ npm run build ก่อนอัปเดตผ่าน GitHub/Vercel ตามวิธีเดิม ไฟล์ชุดนี้ยังไม่ได้ push หรือ deploy ให้อัตโนมัติ
+
+รูปบรรยากาศเป็นกันเองในส่วนเกี่ยวกับผม: public/images/profile/atiwit-casual.jpg ใช้ CSS จัดกรอบช่วงศีรษะถึงอก โดยเก็บไฟล์ต้นฉบับไว้ครบ รูปในเรซูเม่ยังเป็นรูปสุภาพเดิม

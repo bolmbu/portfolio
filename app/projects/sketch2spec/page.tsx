@@ -1,7 +1,7 @@
 import Image from "next/image";
+import TechnicalAccordion from "@/components/TechnicalAccordion";
 import Link from "next/link";
-import Placeholder from "@/components/Placeholder";
-import { featuredProject } from "@/data/portfolio";
+import { featuredProject, sketch2specDetails } from "@/data/portfolio";
 
 export const metadata = {
   title: "Sketch2Spec | Atiwit Portfolio",
@@ -38,7 +38,7 @@ export default function Sketch2SpecPage() {
       <div className="container">
         {/* เมนูด้านบน */}
         <nav className="case-nav">
-          <Link href="/">← กลับหน้าหลัก</Link>
+          <Link href="/">กลับหน้าหลัก</Link>
           <span>PROJECT CASE STUDY</span>
         </nav>
 
@@ -75,7 +75,6 @@ export default function Sketch2SpecPage() {
         <section className="case-section">
           <div className="case-section-heading">
             <div>
-              <span className="case-section-number">01</span>
               <h2>วิดีโอสาธิตการทำงาน</h2>
             </div>
 
@@ -104,7 +103,6 @@ export default function Sketch2SpecPage() {
         {/* ปัญหาที่ต้องการแก้ไข */}
         <section className="case-section case-two-columns">
           <div>
-            <span className="case-section-number">02</span>
             <h2>ปัญหาที่ต้องการแก้ไข</h2>
           </div>
 
@@ -115,7 +113,6 @@ export default function Sketch2SpecPage() {
         <section className="case-section">
           <div className="case-section-heading">
             <div>
-              <span className="case-section-number">03</span>
               <h2>หน้าที่ที่รับผิดชอบ</h2>
             </div>
 
@@ -128,7 +125,6 @@ export default function Sketch2SpecPage() {
           <div className="responsibility-grid">
             {featuredProject.responsibilities.map((item, index) => (
               <div className="responsibility-item" key={item}>
-                <span>{String(index + 1).padStart(2, "0")}</span>
                 <p>{item}</p>
               </div>
             ))}
@@ -139,7 +135,6 @@ export default function Sketch2SpecPage() {
         <section className="case-section">
           <div className="case-section-heading">
             <div>
-              <span className="case-section-number">04</span>
               <h2>ขั้นตอนการทำงานของระบบ</h2>
             </div>
 
@@ -162,10 +157,19 @@ export default function Sketch2SpecPage() {
 
 
 
+        <section className="case-section">
+          <h2>สิ่งที่ได้ลงมือทำและการตัดสินใจ</h2>
+          <p>{sketch2specDetails.contribution}</p>
+          <TechnicalAccordion items={sketch2specDetails.decisions} />
+          <h3>ผลลัพธ์และสิ่งที่ได้เรียนรู้</h3>
+          <ul className="evidence-list">{sketch2specDetails.outcomes.map((item) => <li key={item}>{item}</li>)}</ul>
+          <h3>ข้อจำกัดของต้นแบบ</h3>
+          <ul className="evidence-list">{sketch2specDetails.limitations.map((item) => <li key={item}>{item}</li>)}</ul>
+        </section>
+
         {/* เทคโนโลยี */}
         <section className="case-section case-two-columns">
           <div>
-            <span className="case-section-number">06</span>
             <h2>เทคโนโลยีที่ใช้ในโครงการ</h2>
           </div>
 
@@ -180,11 +184,10 @@ export default function Sketch2SpecPage() {
         <section className="case-section">
           <div className="case-section-heading">
             <div>
-              <span className="case-section-number">07</span>
               <h2>ฟังก์ชันสำคัญ</h2>
             </div>
 
-            <p>ฟังก์ชันที่วางแผนและพัฒนาภายในโครงการ Sketch2Spec</p>
+            <p>ความสามารถของต้นแบบที่นำเสนอ โดยผลตรวจจับและการประมาณราคายังมีข้อจำกัดตามที่ระบุด้านบน</p>
           </div>
 
           <div className="feature-list">

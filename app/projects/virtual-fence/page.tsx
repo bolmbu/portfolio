@@ -29,7 +29,7 @@ export default function VirtualFencePage() {
     <main className="case-study">
       <div className="container">
         <nav className="case-nav">
-          <Link href="/">← กลับหน้าหลัก</Link>
+          <Link href="/">กลับหน้าหลัก</Link>
           <span>PROJECT CASE STUDY</span>
         </nav>
 
@@ -60,7 +60,6 @@ export default function VirtualFencePage() {
         <section className="case-section">
           <div className="case-section-heading">
             <div>
-              <span className="case-section-number">01</span>
               <h2>วิดีโอสาธิต</h2>
             </div>
             <p>ตัวอย่างการตรวจจับบุคคลและการแสดงผลเมื่อเข้าสู่เขตที่กำหนด</p>
@@ -80,7 +79,6 @@ export default function VirtualFencePage() {
 
         <section className="case-section case-two-columns">
           <div>
-            <span className="case-section-number">02</span>
             <h2>ปัญหาที่ต้องการแก้ไข</h2>
           </div>
           <p>
@@ -92,7 +90,6 @@ export default function VirtualFencePage() {
         <section className="case-section">
           <div className="case-section-heading">
             <div>
-              <span className="case-section-number">03</span>
               <h2>ขั้นตอนการทำงาน</h2>
             </div>
             <p>กระบวนการตั้งแต่รับภาพจนถึงแสดงผลการตรวจจับ</p>
@@ -112,7 +109,6 @@ export default function VirtualFencePage() {
         <section className="case-section">
           <div className="case-section-heading">
             <div>
-              <span className="case-section-number">04</span>
               <h2>หน้าที่ที่รับผิดชอบ</h2>
             </div>
             <p>งานที่ดำเนินการภายในโปรเจกต์ VirtualFence</p>
@@ -121,7 +117,6 @@ export default function VirtualFencePage() {
           <div className="responsibility-grid">
             {responsibilities.map((item, index) => (
               <div className="responsibility-item" key={item}>
-                <span>{String(index + 1).padStart(2, "0")}</span>
                 <p>{item}</p>
               </div>
             ))}
@@ -130,7 +125,6 @@ export default function VirtualFencePage() {
 
         <section className="case-section case-two-columns">
           <div>
-            <span className="case-section-number">05</span>
             <h2>เทคโนโลยีที่ใช้</h2>
           </div>
           <div className="case-tech-list">
@@ -139,6 +133,8 @@ export default function VirtualFencePage() {
             ))}
           </div>
         </section>
+
+        <section className="case-section"><h2>สิ่งที่ได้ฝึกจากโปรเจกต์</h2><p>นำผลตรวจจับบุคคลมาเชื่อมกับเงื่อนไขของพื้นที่หวงห้าม รองรับภาพ วิดีโอ และกล้องแบบเรียลไทม์ โดยมีวิดีโอตัวอย่างให้ดูการแสดงผลของระบบ หน้านี้ยังไม่ได้รายงานผลประเมินเชิงตัวเลขหรือประสิทธิภาพในสภาพแวดล้อมจริง</p></section>
 
         <section className="case-cta">
           <div>

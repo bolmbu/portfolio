@@ -29,7 +29,7 @@ export default function ThaiHandwritingPage() {
     <main className="case-study">
       <div className="container">
         <nav className="case-nav">
-          <Link href="/">← กลับหน้าหลัก</Link>
+          <Link href="/">กลับหน้าหลัก</Link>
           <span>PROJECT CASE STUDY</span>
         </nav>
 
@@ -63,7 +63,6 @@ export default function ThaiHandwritingPage() {
         <section className="case-section">
           <div className="case-section-heading">
             <div>
-              <span className="case-section-number">01</span>
               <h2>วิดีโอสาธิต</h2>
             </div>
             <p>ตัวอย่างหน้าจอและขั้นตอนการจัดเก็บข้อมูลลายมือภาษาไทย</p>
@@ -83,7 +82,6 @@ export default function ThaiHandwritingPage() {
 
         <section className="case-section case-two-columns">
           <div>
-            <span className="case-section-number">02</span>
             <h2>
               เป้าหมาย
               <br />
@@ -99,7 +97,6 @@ export default function ThaiHandwritingPage() {
         <section className="case-section">
           <div className="case-section-heading">
             <div>
-              <span className="case-section-number">03</span>
               <h2>ขั้นตอนการจัดเตรียมข้อมูล</h2>
             </div>
             <p>การจัดการ Dataset ตั้งแต่รวบรวมจนพร้อมนำไปใช้งานต่อ</p>
@@ -119,7 +116,6 @@ export default function ThaiHandwritingPage() {
         <section className="case-section">
           <div className="case-section-heading">
             <div>
-              <span className="case-section-number">04</span>
               <h2>หน้าที่ที่รับผิดชอบ</h2>
             </div>
             <p>งานด้านการรวบรวมและจัดเตรียมข้อมูลภายในโปรเจกต์</p>
@@ -128,7 +124,6 @@ export default function ThaiHandwritingPage() {
           <div className="responsibility-grid">
             {responsibilities.map((item, index) => (
               <div className="responsibility-item" key={item}>
-                <span>{String(index + 1).padStart(2, "0")}</span>
                 <p>{item}</p>
               </div>
             ))}
@@ -137,7 +132,6 @@ export default function ThaiHandwritingPage() {
 
         <section className="case-section case-two-columns">
           <div>
-            <span className="case-section-number">05</span>
             <h2>เครื่องมือและทักษะ</h2>
           </div>
           <div className="case-tech-list">
@@ -146,6 +140,8 @@ export default function ThaiHandwritingPage() {
             ))}
           </div>
         </section>
+
+        <section className="case-section"><h2>ขอบเขตงานและสิ่งที่ได้เรียนรู้</h2><p>งานนี้เน้นรวบรวม ตรวจสอบ และจัดรูปแบบข้อมูลลายมือภาษาไทยเพื่อใช้ฝึก AI ในขั้นตอนต่อไป ไม่ใช่ผลสำเร็จของโมเดลรู้จำลายมือ สิ่งที่ได้ฝึกคือการจัดหมวดหมู่ ตั้งชื่อไฟล์ และตรวจคุณภาพข้อมูลก่อนนำไปใช้งาน</p></section>
 
         <section className="case-cta">
           <div>
